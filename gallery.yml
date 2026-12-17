@@ -1,6 +1,3 @@
-# Sample stock photos (Unsplash License), to be replaced by real work.
-# Credits: Theme Photos, Puscas Adryan, Matt Adams, Immo Wegmann,
-# Kellen Riggin, Valdemars Magone (unsplash.com).
 photos:
   - image: /photos/sample-painting.jpg
     caption: Wall painting
@@ -14,3 +11,5 @@ photos:
     caption: Door hardware
   - image: /photos/sample-tools.jpg
     caption: Always the right tool
+  - image: /photos/sample-tools.jpg
+    caption: Test
