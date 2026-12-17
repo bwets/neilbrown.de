@@ -1,1 +1,16 @@
-photos: []
+# Sample stock photos (Unsplash License), to be replaced by real work.
+# Credits: Theme Photos, Puscas Adryan, Matt Adams, Immo Wegmann,
+# Kellen Riggin, Valdemars Magone (unsplash.com).
+photos:
+  - image: /photos/sample-painting.jpg
+    caption: Wall painting
+  - image: /photos/sample-shelf.jpg
+    caption: Wall shelf fitted
+  - image: /photos/sample-sealing.jpg
+    caption: Sealing around a kitchen window
+  - image: /photos/sample-drilling.jpg
+    caption: Drilling and fixing
+  - image: /photos/sample-door-lock.jpg
+    caption: Door hardware
+  - image: /photos/sample-tools.jpg
+    caption: Always the right tool
