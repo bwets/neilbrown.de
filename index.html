@@ -3,60 +3,174 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Neil Brown · Handyman in Luxembourg</title>
-  <meta name="description" content="Neil Brown, handyman in Luxembourg: repairs, assembly, painting, small renovations and odd jobs around the home.">
+  <title>Neil Brown · Handyman &amp; Renovations · Luxembourg, Trier &amp; the Moselle</title>
+  <meta name="description" content="Neil Brown, handyman and renovations across Luxembourg, Trier and the Moselle: bathrooms, tiling, flooring, painting, repairs and outdoor work. Ask for a quote.">
+  <meta property="og:title" content="Neil Brown · Handyman &amp; Renovations">
+  <meta property="og:description" content="Your space. The way you want it. Repairs and renovations across Luxembourg, Trier and the Moselle.">
+  <meta property="og:image" content="assets/img/hero-timber-frame.webp">
+  <meta name="theme-color" content="#1c1a17">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-timber-frame.webp" as="image">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#">Neil Brown</a>
-      <nav>
+      <a class="brand" href="#top" aria-label="Neil Brown, back to top">
+        <img src="assets/img/logo.png" alt="" width="44" height="35">
+        <span class="brand-text">
+          <span class="brand-name">Neil Brown</span>
+          <span class="brand-sub">Handyman &amp; Renovations</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main">
         <a href="#services">Services</a>
+        <a href="#before-after">Before &amp; after</a>
         <!-- IF-GALLERY --><a href="#work">Work</a><!-- /IF-GALLERY -->
-        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
         <a href="#contact" class="btn btn-small">Get a quote</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="top">
+    <!-- Hero -->
     <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Handyman · Luxembourg</p>
-        <h1>Small jobs done properly.</h1>
-        <p class="lead">Repairs, assembly, painting and odd jobs around your home or office, anywhere in Luxembourg.</p>
-        <a href="#contact" class="btn">Ask for a quote</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Luxembourg · Trier · the Moselle valley</p>
+          <h1>Your space.<br><em>The way you <span class="scribble">want it.<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 45 3, 95 2, 150 7 S 245 14, 297 5"/></svg></span></em></h1>
+          <p class="lead">From a dripping tap to a complete bathroom: repairs, tiling, flooring and renovations, done with care and left tidy.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Ask for a quote</a>
+            <a href="tel:+352621496524" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+              +352 621 496 524
+            </a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>82%</strong> recommend us on Facebook</li>
+            <li><strong>EN · FR</strong> spoken on site</li>
+            <li><strong>LU · DE</strong> registered in both</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <figure class="photo photo-main">
+            <img src="assets/img/hero-timber-frame.webp" width="1600" height="1200" alt="Restored timber-frame cottage with freshly painted black beams and white panels">
+            <figcaption>Timber-frame cottage, restored</figcaption>
+          </figure>
+          <figure class="photo photo-inset">
+            <img src="assets/img/hero-shower.webp" width="675" height="900" alt="Walk-in shower tiled with patterned cement-look tiles">
+            <figcaption>Patterned-tile shower</figcaption>
+          </figure>
+          <div class="stamp" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+              <text><textPath href="#ring">HANDYMAN · RENOVATIONS · REPAIRS · </textPath></text>
+            </svg>
+            <span class="stamp-mark">NB</span>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- Service area ribbon -->
+    <div class="ribbon" aria-label="Areas served">
+      <div class="ribbon-track">
+        <span>Luxembourg</span><span>Trier</span><span>Thionville</span><span>Arlon</span><span>Bitburg</span><span>Schweich</span><span>Saarburg</span><span>Grevenmacher</span>
+        <span aria-hidden="true">Luxembourg</span><span aria-hidden="true">Trier</span><span aria-hidden="true">Thionville</span><span aria-hidden="true">Arlon</span><span aria-hidden="true">Bitburg</span><span aria-hidden="true">Schweich</span><span aria-hidden="true">Saarburg</span><span aria-hidden="true">Grevenmacher</span>
+      </div>
+    </div>
+
+    <!-- Services -->
     <section id="services" class="section">
       <div class="container">
-        <h2>Services</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Repairs</h3>
-            <p>Doors, hinges, locks, shelves, taps, leaks and all the little things that stopped working.</p>
+        <div class="section-head">
+          <p class="kicker">01 <span>Services</span></p>
+          <h2>Six trades, <em>one phone number.</em></h2>
+          <p class="section-lead">Bring your to-do list. Whatever the problem, we'll find the solution, and if it needs a specialist, we know one.</p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V12a6 6 0 0 1 12 0v2"/><path d="M16 18h12l-2-4h-8z"/><path d="M19 24v3M23 24v4M27 24v3M21 31v3M25 31v3"/><path d="M6 42h36"/></svg>
+            <h3>Bathrooms &amp; renovations</h3>
+            <p>Complete bathroom rebuilds, walk-in showers, plastering, and fix-ups before renting or at the end of a lease.</p>
           </article>
-          <article class="card">
-            <h3>Furniture assembly</h3>
-            <p>Flat-pack furniture assembled, levelled and fixed to the wall where needed.</p>
+          <article class="service">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h14v14H8zM26 8h14v14H26zM8 26h14v14H8zM26 26h14v14H26z"/></svg>
+            <h3>Tiling &amp; flooring</h3>
+            <p>Wall and floor tiles, laminate and oak-look floors, skirting boards and the tidy edges in between.</p>
           </article>
-          <article class="card">
-            <h3>Painting</h3>
-            <p>Walls, ceilings, woodwork and touch-ups, with clean edges and a tidy finish.</p>
+          <article class="service">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="28" height="12" rx="3"/><path d="M36 12h4v10H24v6"/><rect x="21" y="28" width="6" height="14" rx="2"/></svg>
+            <h3>Painting &amp; decorating</h3>
+            <p>Walls, ceilings, wallpaper, feature walls and woodwork, inside and out.</p>
           </article>
-          <article class="card">
-            <h3>Mounting &amp; hanging</h3>
-            <p>TVs, mirrors, pictures, curtain rails, blinds and shelving, securely fixed.</p>
+          <article class="service">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M29 7a9 9 0 0 0-8.6 11.6L7.5 31.5a4 4 0 0 0 5.7 5.7l12.9-12.9A9 9 0 0 0 37.7 13l-5.6 5.6-4.2-1.4-1.4-4.2L32 7.4A9 9 0 0 0 29 7z"/></svg>
+            <h3>Repairs &amp; odd jobs</h3>
+            <p>Shutters and roller blinds, doors, locks, drawers, leaking taps, garage doors: the little things that stopped working.</p>
           </article>
-          <article class="card">
-            <h3>Small renovations</h3>
-            <p>Silicone, grout, skirting boards, flooring touch-ups and minor carpentry.</p>
+          <article class="service">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="8" width="34" height="32" rx="2"/><path d="M7 20h34M24 20v20M19 14h10M19 29v2M29 29v2"/></svg>
+            <h3>Kitchens &amp; furniture</h3>
+            <p>Kitchen fitting and repairs, IKEA and flat-pack assembly, shelves, rails and made-to-measure pieces.</p>
           </article>
-          <article class="card">
-            <h3>Odd jobs</h3>
-            <p>Not sure if it's a handyman job? Ask anyway.</p>
+          <article class="service">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42V22"/><path d="M24 30c-8 0-13-6-13-14 8 0 13 6 13 14zM24 26c0-8 5-14 13-14 0 8-5 14-13 14z"/><path d="M6 42h36"/></svg>
+            <h3>Outdoor &amp; clearances</h3>
+            <p>Decking, patios, garden steps and tidying, plus house clearances when a place needs emptying.</p>
+          </article>
+        </div>
+
+        <p class="network">Need something bigger? We work with trusted <strong>energy advisors</strong>, <strong>window installers</strong> and <strong>roofers</strong>.</p>
+      </div>
+    </section>
+
+    <!-- Before & after -->
+    <section id="before-after" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">02 <span>Before &amp; after</span></p>
+          <h2>The difference <em>is in the detail.</em></h2>
+        </div>
+
+        <div class="ba-list">
+          <article class="ba">
+            <div class="ba-pair">
+              <figure><img src="assets/img/ba-timber-before.webp" loading="lazy" width="1000" height="750" alt="Timber-frame wall before: weathered, peeling beams"><figcaption>Before</figcaption></figure>
+              <figure><img src="assets/img/ba-timber-after.webp" loading="lazy" width="1000" height="750" alt="The same cottage after: beams repaired and painted black, panels white"><figcaption>After</figcaption></figure>
+            </div>
+            <h3>Timber-frame cottage</h3>
+            <p>Weathered beams repaired, sanded and repainted, panels refreshed.</p>
+          </article>
+          <article class="ba">
+            <div class="ba-pair">
+              <figure><img src="assets/img/ba-fireplace-before.webp" loading="lazy" width="1000" height="750" alt="Living room before: bare plaster wall marked up for a TV"><figcaption>Before</figcaption></figure>
+              <figure><img src="assets/img/ba-fireplace-after.webp" loading="lazy" width="750" height="1000" alt="After: a finished feature wall with a TV niche and an electric fire"><figcaption>After</figcaption></figure>
+            </div>
+            <h3>Living-room feature wall</h3>
+            <p>A bare wall turned into a built-in TV niche and electric fire.</p>
+          </article>
+          <article class="ba">
+            <div class="ba-pair">
+              <figure><img src="assets/img/ba-wc-before.webp" loading="lazy" width="750" height="1000" alt="Guest WC before: green mosaic tiles"><figcaption>Before</figcaption></figure>
+              <figure><img src="assets/img/ba-wc-after.webp" loading="lazy" width="750" height="1000" alt="Guest WC after: black, white and grey hexagon tiles"><figcaption>After</figcaption></figure>
+            </div>
+            <h3>Guest WC</h3>
+            <p>Dated mosaic out, hexagon tiles in, from the wall right through to the hall.</p>
+          </article>
+          <article class="ba">
+            <div class="ba-pair">
+              <figure><img src="assets/img/ba-bathroom-before.webp" loading="lazy" width="1000" height="750" alt="Bathroom before: stripped back with exposed pipework"><figcaption>Before</figcaption></figure>
+              <figure><img src="assets/img/ba-bathroom-after.webp" loading="lazy" width="1000" height="750" alt="Bathroom after: new vanity unit, mirror cabinet and wall-hung WC"><figcaption>After</figcaption></figure>
+            </div>
+            <h3>Bathroom refit</h3>
+            <p>New pipework, vanity unit, mirror cabinet and wall-hung WC.</p>
           </article>
         </div>
       </div>
@@ -65,7 +179,11 @@
     <!-- IF-GALLERY -->
     <section id="work" class="section">
       <div class="container">
-        <h2>Recent work</h2>
+        <div class="section-head">
+          <p class="kicker">03 <span>Recent work</span></p>
+          <h2>Straight from <em>the job site.</em></h2>
+          <p class="section-lead">Real photos of real jobs. Click any picture to see it larger.</p>
+        </div>
         <div class="gallery">
           <!-- GALLERY -->
         </div>
@@ -73,38 +191,113 @@
     </section>
     <!-- /IF-GALLERY -->
 
-    <section id="about" class="section">
-      <div class="container narrow">
-        <h2>About</h2>
-        <p>I'm Neil, a handyman based in Luxembourg. I take on the jobs that are too small for a contractor but too fiddly to do yourself, and I turn up when I say I will.</p>
-        <p>I work across the whole country: Luxembourg City and surroundings, the south, the centre and the north.</p>
+    <!-- Reviews -->
+    <section id="reviews" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">04 <span>Reviews</span></p>
+          <h2>Kind words <em>from clients.</em></h2>
+          <p class="section-lead"><a href="https://www.facebook.com/Renovations.Handyman/reviews" target="_blank" rel="noopener">82% recommend us on Facebook</a>, from 9 reviews.</p>
+        </div>
+        <div class="reviews">
+          <blockquote class="review">
+            <p>Delighted with the work that Neil and his team have done on my house. Neil has given me practical advice and found good solutions for some challenging work. The results have made such a difference to the whole house.</p>
+            <footer>Julie K. <span>Grevenmacher</span></footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>We had a huge list of little jobs such as awkward drawers, a difficult lock, doors that didn't work well, blinds to put up&hellip; The repairs have saved us from needing to replace items and have made life a little more pleasant!</p>
+            <footer>Rebecca B.</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Neil kindly worked us into his very busy schedule and did an outstanding job. He arrived on time every morning and was professional, helpful and courteous at all times. Nothing was ever a problem and the cost was reasonable.</p>
+            <footer>Adrienne D.</footer>
+          </blockquote>
+          <blockquote class="review review-short">
+            <p>Totally recommend Neil and his team! They're very efficient and Neil is extremely helpful. A+++</p>
+            <footer>Marie C.</footer>
+          </blockquote>
+          <blockquote class="review review-short">
+            <p>Quick response time, professional customer care. Highly recommend, especially for garage doors with remotes and problems.</p>
+            <footer>Patricia A.</footer>
+          </blockquote>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="container narrow">
-        <h2>Contact</h2>
-        <p>Tell me what needs doing, ideally with a photo, and I'll get back to you with a quote.</p>
-        <ul class="contact-list">
-          <!-- TODO: replace with real contact details -->
-          <li><span>Phone</span> <a href="tel:+352000000000">+352 000 000 000</a></li>
-          <li><span>Email</span> <a href="mailto:hello@neilbrown.de">hello@neilbrown.de</a></li>
-          <li><span>Area</span> All of Luxembourg</li>
+    <!-- How it works -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">05 <span>How it works</span></p>
+          <h2>Simple, <em>from first message to last sweep.</em></h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-no">1</span>
+            <h3>Tell us what you need</h3>
+            <p>Send a message with a photo or a short description. A list of small jobs is welcome too.</p>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <h3>We take a look</h3>
+            <p>For bigger jobs we come round, give practical advice and send you a quote.</p>
+          </li>
+          <li>
+            <span class="step-no">3</span>
+            <h3>We get it done</h3>
+            <p>The work is done properly, and the place is left clean and tidy.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-dark contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker">06 <span>Contact</span></p>
+          <h2>Got a to-do list? <em>Let's sort it out.</em></h2>
+          <p class="section-lead">Send a photo or a short description of the job and you'll get a quote. We speak English and French.</p>
+          <div class="hero-actions">
+            <a href="tel:+352621496524" class="btn">Call +352 621 496 524</a>
+            <a href="mailto:renovations@neilbrown.de?subject=Quote%20request" class="btn btn-ghost-light">Email us</a>
+          </div>
+        </div>
+        <ul class="contact-card">
+          <li><span>Phone</span><a href="tel:+352621496524">+352 621 496 524</a></li>
+          <li><span>Email</span><a href="mailto:renovations@neilbrown.de">renovations@neilbrown.de</a></li>
+          <li><span>Facebook</span><a href="https://www.facebook.com/Renovations.Handyman" target="_blank" rel="noopener">Renovations.Handyman</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/handyman.renovations/" target="_blank" rel="noopener">@handyman.renovations</a></li>
+          <li><span>Area</span>Luxembourg, Trier, Thionville, Arlon, Bitburg, Schweich, Saarburg and around</li>
         </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year">2026</span> Neil Brown · Handyman, Luxembourg</p>
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/img/logo.png" alt="Neil Brown logo" width="90" height="71" class="footer-logo">
+        <p>Handyman, renovations &amp; repairs.<br>&copy; <span id="year">2026</span> Neil Brown</p>
+      </div>
+      <div id="impressum" class="impressum">
+        <h2>Impressum</h2>
+        <p>Neil Brown<br>Moselstrasse 48<br>D-54441 Wellen, Germany</p>
+        <p>USt-IdNr: DE267881724<br>TVA Luxembourg: LU23775132</p>
+        <p><a href="mailto:renovations@neilbrown.de">renovations@neilbrown.de</a> · <a href="tel:+352621496524">+352 621 496 524</a></p>
+      </div>
     </div>
   </footer>
 
   <!-- IF-GALLERY -->
-  <dialog id="lightbox" class="lightbox" aria-label="Photo">
-    <img alt="">
-    <p class="lightbox-caption"></p>
+  <dialog id="lightbox" class="lightbox" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+    <button class="lb-btn lb-prev" aria-label="Previous photo">&#8249;</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" aria-label="Next photo">&#8250;</button>
   </dialog>
   <!-- /IF-GALLERY -->
 
@@ -113,18 +306,31 @@
 
     const lightbox = document.getElementById('lightbox');
     if (lightbox) {
+      const links = [...document.querySelectorAll('.gallery a')];
       const img = lightbox.querySelector('img');
-      const caption = lightbox.querySelector('.lightbox-caption');
-      document.querySelectorAll('.gallery a').forEach((link) => {
-        link.addEventListener('click', (e) => {
-          e.preventDefault();
-          img.src = link.href;
-          img.alt = link.querySelector('img').alt;
-          caption.textContent = link.dataset.caption || '';
-          lightbox.showModal();
-        });
+      const caption = lightbox.querySelector('figcaption');
+      let current = 0;
+      const show = (i) => {
+        current = (i + links.length) % links.length;
+        const link = links[current];
+        img.src = link.href;
+        img.alt = link.querySelector('img').alt;
+        caption.textContent = link.dataset.caption || '';
+      };
+      links.forEach((link, i) => link.addEventListener('click', (e) => {
+        e.preventDefault();
+        show(i);
+        lightbox.showModal();
+      }));
+      lightbox.querySelector('.lb-prev').addEventListener('click', (e) => { e.stopPropagation(); show(current - 1); });
+      lightbox.querySelector('.lb-next').addEventListener('click', (e) => { e.stopPropagation(); show(current + 1); });
+      lightbox.querySelector('.lb-close').addEventListener('click', () => lightbox.close());
+      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.open) return;
+        if (e.key === 'ArrowLeft') show(current - 1);
+        if (e.key === 'ArrowRight') show(current + 1);
       });
-      lightbox.addEventListener('click', () => lightbox.close());
     }
   </script>
 </body>

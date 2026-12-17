@@ -1,15 +1,49 @@
 photos:
-  - image: /photos/sample-painting.jpg
-    caption: Wall painting
-  - image: /photos/sample-shelf.jpg
-    caption: Wall shelf fitted
-  - image: /photos/sample-sealing.jpg
-    caption: Sealing around a kitchen window
-  - image: /photos/sample-drilling.jpg
-    caption: Drilling and fixing
-  - image: /photos/sample-door-lock.jpg
-    caption: Door hardware
-  - image: /photos/sample-tools.jpg
-    caption: Always the right tool
-  - image: /photos/sample-tools.jpg
-    caption: Test
+  - image: /photos/patterned-tile-shower.jpg
+    caption: Walk-in shower with patterned tiles
+  - image: /photos/feature-wall-tv-fire.jpg
+    caption: Feature wall with TV niche and electric fire
+  - image: /photos/timber-frame-cottage-gable.jpg
+    caption: Timber-frame cottage, beams restored and repainted
+  - image: /photos/hexagon-tiles-hallway.jpg
+    caption: Hexagon tiles running from the WC into the hall
+  - image: /photos/bedroom-feature-wallpaper.jpg
+    caption: Bedroom with feature wallpaper and a new floor
+  - image: /photos/balcony-larch-decking.jpg
+    caption: Wooden decking on a balcony
+  - image: /photos/tiled-floor-grey-wall.jpg
+    caption: Large floor tiles and a grey feature wall
+  - image: /photos/oak-floor-living-room.jpg
+    caption: Oak-look floor laid through a living room
+  - image: /photos/garden-steps-railing.jpg
+    caption: New garden steps with a stainless railing
+  - image: /photos/timber-frame-cottage-side.jpg
+    caption: Timber-frame cottage, garden side
+  - image: /photos/walk-in-shower.jpg
+    caption: Walk-in shower and wall-hung WC
+  - image: /photos/hexagon-tiles-wc-hall.jpg
+    caption: Hexagon tiles meeting the hallway floor
+  - image: /photos/bedroom-navy-walls.jpg
+    caption: Navy walls, wallpaper and a wood floor
+  - image: /photos/tiled-floor-teal-wall.jpg
+    caption: Polished floor tiles and a teal accent wall
+  - image: /photos/stone-patio-cleaned.jpg
+    caption: Natural stone patio, pressure-cleaned
+  - image: /photos/shower-room.jpg
+    caption: Compact shower room
+  - image: /photos/oak-floor-laying.jpg
+    caption: Laying an oak-look floor
+  - image: /photos/balcony-decking-door.jpg
+    caption: Balcony decking along the facade
+  - image: /photos/shower-waterproofing.jpg
+    caption: Shower area waterproofed, ready for tiling
+  - image: /photos/bathroom-first-fix.jpg
+    caption: Bathroom first fix, new pipework and WC frame
+  - image: /photos/kitchen-floor-tiles.jpg
+    caption: New kitchen floor tiles
+  - image: /photos/galvanised-pipe-rail.jpg
+    caption: Made-to-measure rail from galvanised pipe
+  - image: /photos/bedroom-oak-floor.jpg
+    caption: Bedroom with a new oak-look floor
+  - image: /photos/hexagon-tiles-entrance.jpg
+    caption: Hexagon tiles at the entrance

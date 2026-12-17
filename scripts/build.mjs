@@ -1,6 +1,6 @@
 // Builds the site into _site/: resizes the photos listed in gallery.yml
 // and injects the gallery into index.html.
-import { readFile, writeFile, mkdir, copyFile, rm, access } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, copyFile, cp, rm, access } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 import YAML from 'yaml';
@@ -9,7 +9,7 @@ const root = path.resolve(import.meta.dirname, '..');
 const out = path.join(root, '_site');
 
 const FULL = 1600; // longest side of the enlarged photo
-const THUMB = 600; // longest side of the thumbnail
+const THUMB = 800; // longest side of the thumbnail
 
 const escapeHtml = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -88,5 +88,6 @@ if (items.length) {
 }
 await writeFile(path.join(out, 'index.html'), html);
 await copyFile(path.join(root, 'style.css'), path.join(out, 'style.css'));
+await cp(path.join(root, 'assets'), path.join(out, 'assets'), { recursive: true });
 
 console.log(`Built _site with ${items.length} photo(s).`);
