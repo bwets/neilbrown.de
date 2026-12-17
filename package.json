@@ -1,0 +1,12 @@
+{
+  "name": "neilbrown.de",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "yaml": "^2.9.1"
+  }
+}

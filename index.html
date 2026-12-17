@@ -13,6 +13,7 @@
       <a class="brand" href="#">Neil Brown</a>
       <nav>
         <a href="#services">Services</a>
+        <!-- IF-GALLERY --><a href="#work">Work</a><!-- /IF-GALLERY -->
         <a href="#about">About</a>
         <a href="#contact" class="btn btn-small">Get a quote</a>
       </nav>
@@ -61,7 +62,18 @@
       </div>
     </section>
 
-    <section id="about" class="section section-alt">
+    <!-- IF-GALLERY -->
+    <section id="work" class="section">
+      <div class="container">
+        <h2>Recent work</h2>
+        <div class="gallery">
+          <!-- GALLERY -->
+        </div>
+      </div>
+    </section>
+    <!-- /IF-GALLERY -->
+
+    <section id="about" class="section">
       <div class="container narrow">
         <h2>About</h2>
         <p>I'm Neil, a handyman based in Luxembourg. I take on the jobs that are too small for a contractor but too fiddly to do yourself, and I turn up when I say I will.</p>
@@ -89,6 +101,31 @@
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <!-- IF-GALLERY -->
+  <dialog id="lightbox" class="lightbox" aria-label="Photo">
+    <img alt="">
+    <p class="lightbox-caption"></p>
+  </dialog>
+  <!-- /IF-GALLERY -->
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox) {
+      const img = lightbox.querySelector('img');
+      const caption = lightbox.querySelector('.lightbox-caption');
+      document.querySelectorAll('.gallery a').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          img.src = link.href;
+          img.alt = link.querySelector('img').alt;
+          caption.textContent = link.dataset.caption || '';
+          lightbox.showModal();
+        });
+      });
+      lightbox.addEventListener('click', () => lightbox.close());
+    }
+  </script>
 </body>
 </html>

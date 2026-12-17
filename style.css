@@ -52,20 +52,34 @@ nav a:hover { color: var(--accent-dark); }
 .btn-small { padding: 0.45rem 0.9rem; color: #fff !important; }
 
 /* Hero */
-.hero { padding: 6rem 0 5rem; background: var(--bg-alt); }
+.hero { padding: 6rem 0 5rem; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; color: var(--accent-dark); font-weight: 600; margin: 0 0 0.5rem; }
 .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0 0 1rem; }
 .lead { font-size: 1.2rem; color: var(--muted); max-width: 36rem; margin: 0 0 2rem; }
 
 /* Sections */
 .section { padding: 4.5rem 0; }
-.section-alt { background: var(--bg-alt); }
+main > section:nth-of-type(odd) { background: var(--bg-alt); }
 h2 { font-size: 2rem; margin: 0 0 1.5rem; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem; }
 .card { border: 1px solid #e6e2dc; border-radius: var(--radius); padding: 1.5rem; }
 .card h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
 .card p { margin: 0; color: var(--muted); }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.gallery-item { margin: 0; }
+.gallery-item a { display: block; border-radius: var(--radius); overflow: hidden; background: #e6e2dc; }
+.gallery-item img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.2s; }
+.gallery-item a:hover img { transform: scale(1.03); }
+.gallery-item figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.95rem; }
+
+.lightbox { border: 0; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; cursor: zoom-out; }
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.85); }
+.lightbox img { display: block; max-width: 95vw; max-height: 85vh; margin: 0 auto; border-radius: 6px; }
+.lightbox-caption { color: #fff; text-align: center; margin: 0.75rem 0 0; }
+.lightbox-caption:empty { display: none; }
 
 /* Contact */
 .contact-list { list-style: none; padding: 0; margin: 1.5rem 0 0; }

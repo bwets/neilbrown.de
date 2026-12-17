@@ -1,0 +1,28 @@
+# Pages CMS configuration (https://pagescms.org)
+media:
+  input: photos
+  output: /photos
+  categories: [image]
+  rename: safe
+
+content:
+  - name: gallery
+    label: Photo gallery
+    type: file
+    path: gallery.yml
+    fields:
+      - name: photos
+        label: Photos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {caption}'
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+          - name: caption
+            label: Caption (optional)
+            type: string
